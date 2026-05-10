@@ -1,0 +1,31 @@
+# Artefatos de build .NET
+bin/
+obj/
+
+# Saída gerada pelo programa (não faz parte do código)
+output/
+
+# IDEs
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Claude Code (metadados locais)
+.claude/
+memory/
+
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+
+# IMPORTANTE: a pasta data/ e o CSV NÃO são ignorados.
+# O arquivo data/dow30_returns.csv faz parte do repositório.

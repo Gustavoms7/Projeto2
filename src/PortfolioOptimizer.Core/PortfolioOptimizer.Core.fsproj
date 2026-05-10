@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>PortfolioOptimizer.Core</AssemblyName>
+    <Nullable>enable</Nullable>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Types.fs" />
+    <Compile Include="CsvReader.fs" />
+    <Compile Include="MarketData.fs" />
+    <Compile Include="Portfolio.fs" />
+    <Compile Include="Simulation.fs" />
+  </ItemGroup>
+
+</Project>
